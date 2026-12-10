@@ -1,12 +1,12 @@
 # import requests
 
-# headers = {"Authorization": "Bearer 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"}  # your token
+# headers = {"Authorization": "Bearer hf_xxx"}  # your token
 
 # url = "https://datasets-server.huggingface.co/splits?dataset=ai4bharat/Rasa"
 # print(requests.get(url, headers=headers).json())
 # import requests
 
-# headers = {"Authorization": "Bearer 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"}
+# headers = {"Authorization": "Bearer hf_xxx"}
 
 # url = "https://datasets-server.huggingface.co/first-rows?dataset=ai4bharat/Rasa&config=default&split=train"
 
